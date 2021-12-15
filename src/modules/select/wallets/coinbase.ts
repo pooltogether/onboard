@@ -26,7 +26,7 @@ function coinbase(options: CommonWalletOptions): WalletModule {
       }
     },
     type: 'injected',
-    link: 'https://go.cb-w.com/p6UkDPpxu0',
+    link: `https://go.cb-w.com/xoXnYwQimhb?cb_url=${window.location.href}`,
     installMessage: mobileWalletInstallMessage,
     mobile: true,
     preferred

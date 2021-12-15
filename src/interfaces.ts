@@ -199,6 +199,10 @@ export interface WalletConnectOptions extends CommonWalletOptions {
   mobile?: boolean
 }
 
+export interface MewConnectOptions extends CommonWalletOptions {
+  rpcUrl: string
+}
+
 /*
  * Types taken from https://github.com/ethereumjs/ethereumjs-vm/blob/eb05651554ec23d2ba7c46af6e5f5a7bc199f217/packages/common/src/types.ts#L15
  * since they are not exported
@@ -504,18 +508,15 @@ export interface WalletInterfaceStore {
 
 export interface WalletStateSliceStore {
   subscribe: (subscriber: (store: any) => void) => () => void
-  reset: () => void
   setStateSyncer: (
     stateSyncer: StateSyncer
   ) => { clear: () => void } | undefined
+  reset: () => void
   get: () => any
 }
 
-export interface BalanceStore {
-  subscribe: (subscriber: (store: any) => void) => () => void
+export interface BalanceStore extends WalletStateSliceStore {
   setStateSyncer: (stateSyncer: StateSyncer) => undefined
-  reset: () => void
-  get: () => any
 }
 
 export type Browser = {
