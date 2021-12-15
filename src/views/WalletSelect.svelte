@@ -309,6 +309,19 @@
       </p>
     {/if}
     {#if !selectedWalletModule}
+      <div class='bn-onboard-custom bn-onboard-disclaimer'>
+        By connecting a wallet, you agree to PoolTogether's <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://pooltogether.com/terms"
+        >Terms of Service</a> and acknowledge that you have read and understand the
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://pooltogether.com/protocol-disclaimer"
+        >PoolTogether protocol disclaimer</a>.
+      </div>
+      
       <p class="bn-onboard-custom bn-onboard-select-description">
         {@html modalData.description}
       </p>
